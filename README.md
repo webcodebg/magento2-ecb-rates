@@ -29,7 +29,7 @@ bin/magento setup:upgrade
 
 ## Compatibility
 
-Magento Open Source and Mage-OS 2.4.7–2.4.9, PHP 8.1–8.5.
+Magento Open Source and Mage-OS 2.4.7–2.4.9, PHP 8.3–8.5.
 
 ## License
 

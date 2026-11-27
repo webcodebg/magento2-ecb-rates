@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "^8.1",
+        "php": "^8.3",
         "ext-simplexml": "*",
         "magento/framework": "*",
         "magento/module-directory": "*"
